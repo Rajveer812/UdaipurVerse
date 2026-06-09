@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Noto+Sans+JP:wght@100..900&family=Pacifico&family=Roboto+Slab:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Gallery - UdaipurVerse</title>
+    <style>
+      .pacifico-regular {
+        font-family: "Pacifico", serif;
+        font-weight: 500;
+        font-style: normal;
+      }
+      .roboto-slab {
+        font-family: "Roboto Slab", serif;
+        font-weight: 600;
+        font-style: normal;
+      }
+      .noto-sans-jp {
+        font-family: "Noto Sans JP", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+      .mulish {
+        font-family: "Mulish", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+      }
+    </style>
+  </head>
+  <body class="mulish bg-gray-200 flex flex-col min-h-screen">
+    <header>
+      <nav
+        class="flex flex-col md:flex-row items-center gap-4 md:justify-between p-4 border-b border-gray-300/50 bg-linear-to-r from-gray-200 to-slate-300"
+      >
+        <div>
+          <h1 class="text-3xl pacifico-regular"><a href="/">UdaipurVerse</a></h1>
+        </div>
+        <ul class="flex justify-center gap-4">
+          <li><a href="/gallery.html" class="">Gallery</a></li>
+          <li><a href="/About.html" class="">About Me</a></li>
+        </ul>
+        <button class="bg-black text-white p-2 rounded-full px-6 w-full md:w-auto">
+          Contact
+        </button>
+      </nav>
+    </header>
+
+    <main class="p-6 md:p-12 lg:p-20 flex-grow">
+      <div class="text-center mb-12 lg:mb-16">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl roboto-slab text-gray-900 mb-4">
+          Visual Journey
+        </h1>
+        <p class="text-lg text-gray-700 noto-sans-jp max-w-2xl mx-auto leading-relaxed">
+          Explore the breathtaking landscapes, magnificent palaces, and vibrant culture of Udaipur through our curated gallery.
+        </p>
+      </div>
+
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Gallery Item 1 -->
+        <div class="group rounded-3xl border border-gray-300/50 bg-white/40 backdrop-blur-md overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 flex flex-col">
+          <div class="overflow-hidden relative">
+            <img
+              class="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700"
+              src="/assets/fatehsagar (Small).jpg"
+              alt="Fatehsagar"
+            />
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500"></div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between">
+            <div>
+              <h2 class="text-2xl font-bold roboto-slab text-gray-900 mb-3">Fatehsagar</h2>
+              <p class="text-gray-700 noto-sans-jp text-sm leading-relaxed">
+                Fateh Sagar Lake is a stunning artificial lake in Udaipur, offering scenic boat rides and framed by the beautiful Aravalli Hills.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 2 -->
+        <div class="group rounded-3xl border border-gray-300/50 bg-white/40 backdrop-blur-md overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 flex flex-col">
+          <div class="overflow-hidden relative">
+            <img
+              class="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700"
+              src="/assets/dudhtalai (Small).jpg"
+              alt="Dudh Talai"
+            />
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500"></div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between">
+            <div>
+              <h2 class="text-2xl font-bold roboto-slab text-gray-900 mb-3">Dudh Talai</h2>
+              <p class="text-gray-700 noto-sans-jp text-sm leading-relaxed">
+                A serene lakefront garden near City Palace, Dudh Talai offers spectacular sunset views, a musical fountain, and access to the Karni Mata ropeway.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 3 -->
+        <div class="group rounded-3xl border border-gray-300/50 bg-white/40 backdrop-blur-md overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 flex flex-col">
+          <div class="overflow-hidden relative">
+            <img
+              class="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700"
+              src="/assets/gangaur (Small).jpg"
+              alt="Gangaur Ghat"
+            />
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500"></div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between">
+            <div>
+              <h2 class="text-2xl font-bold roboto-slab text-gray-900 mb-3">Gangaur Ghat</h2>
+              <p class="text-gray-700 noto-sans-jp text-sm leading-relaxed">
+                A prominent waterfront situated on the banks of Lake Pichola. It is famous for its vibrant cultural festivals and beautiful evening views.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 4 -->
+        <div class="group rounded-3xl border border-gray-300/50 bg-white/40 backdrop-blur-md overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 flex flex-col">
+          <div class="overflow-hidden relative">
+            <img
+              class="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700"
+              src="/assets/citypalace (Small).jpg"
+              alt="City Palace"
+            />
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500"></div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between">
+            <div>
+              <h2 class="text-2xl font-bold roboto-slab text-gray-900 mb-3">City Palace</h2>
+              <p class="text-gray-700 noto-sans-jp text-sm leading-relaxed">
+                A majestic architectural marvel towering over Lake Pichola, showcasing a blend of Rajasthani and Mughal heritage with intricate courtyards.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 5 -->
+        <div class="group rounded-3xl border border-gray-300/50 bg-white/40 backdrop-blur-md overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 flex flex-col">
+          <div class="overflow-hidden relative">
+            <img
+              class="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700"
+              src="/assets/lakebadi (Small).jpg"
+              alt="Lake Badi"
+            />
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500"></div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between">
+            <div>
+              <h2 class="text-2xl font-bold roboto-slab text-gray-900 mb-3">Lake Badi</h2>
+              <p class="text-gray-700 noto-sans-jp text-sm leading-relaxed">
+                A peaceful and less crowded freshwater lake built by Maharana Raj Singh, surrounded by hills and known for the nearby Bahubali Hills viewpoint.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 6 -->
+        <div class="group rounded-3xl border border-gray-300/50 bg-white/40 backdrop-blur-md overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 flex flex-col">
+          <div class="overflow-hidden relative">
+            <img
+              class="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700"
+              src="/assets/karnimata (Small).jpg"
+              alt="Karni Mata Temple"
+            />
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500"></div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between">
+            <div>
+              <h2 class="text-2xl font-bold roboto-slab text-gray-900 mb-3">Karni Mata Temple</h2>
+              <p class="text-gray-700 noto-sans-jp text-sm leading-relaxed">
+                Perched on the Machla Magra Hills, this sacred Hindu temple is accessible via ropeway and provides breathtaking panoramic views of the city.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-black text-white mt-auto py-8 px-6 rounded-t-2xl">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="text-center md:text-left">
+          <h2 class="text-3xl pacifico-regular text-white mb-2">UdaipurVerse</h2>
+          <p class="text-gray-400 text-sm noto-sans-jp max-w-sm">
+            Discovering the City of Lakes, its heritage, and scenic beauty. Curating the visual summary of Udaipur.
+          </p>
+        </div>
+        <div class="flex gap-4">
+          <button class="border border-gray-600 hover:border-white hover:bg-white hover:text-black transition-all duration-300 p-2 rounded-full px-6">
+            Get in Touch
+          </button>
+        </div>
+      </div>
+      <div class="mt-12 pt-6 border-t border-gray-800 text-center text-gray-500 text-sm noto-sans-jp">
+        &copy; 2026 UdaipurVerse. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
